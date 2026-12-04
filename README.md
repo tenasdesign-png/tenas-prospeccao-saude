@@ -132,3 +132,8 @@ O código mostra o resultado de cada tentativa, ex.: `LIMITE · gemini:gemini-3-
 - Nada é salvo: as respostas ficam em memória só durante a requisição e são enviadas à IA (Vercel AI Gateway) para gerar o resultado.
 - Não há banco de dados, cadastro, e-mail ou telefone. As respostas ficam apenas no `sessionStorage` do próprio navegador (somem ao fechar a aba).
 - O contato comercial só acontece se a pessoa tocar no botão do WhatsApp.
+
+## Área particular protegida
+
+O arquivo `middleware.js` pede usuário e senha para tudo do site, menos o Gerador de Bios (`/bio`, `/api/bio`, `/api/bio-config`), que continua público.
+Usuário e senha ficam nas variáveis `CRM_USER` e `CRM_PASSWORD` do Vercel. Sem elas, a área particular fica bloqueada.
